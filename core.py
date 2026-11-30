@@ -69,4 +69,19 @@ class Model:
         self.th = self.th
         self.tv = self.tv
 
+        return (2 * lam + self.a * np.exp(-lam * self.tv) * (1 - self.tv * lam)
+                - self.a * self.b * self.th * np.exp(-lam * self.th) * (1 - np.exp(-1j * xi)))
+
+    def chi_xi(self, lam, xi):
+        self.a = self.a
+        self.beta = self.beta
+        self.th = self.th
+        self.tv = self.tv
+
+        return self.a * self.b * np.exp(-lam * self.th) * 1j * np.exp(-1j * xi)
+
+
+
+
+
     
