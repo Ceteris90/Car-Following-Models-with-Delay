@@ -66,10 +66,10 @@ intelligent driver model (IDM).
 
 The growth rate along the ray $j = wt$ is computed with exponential weights instead of by tracking
 saddle points. With delay, saddle points collide, and continuation can jump to a wrong branch.
-$$
+```math
 S(\eta)=\max_{\xi}\ \operatorname{Re}\lambda_{\max}(\xi+i\eta),\qquad
-G(w)=\min_{\eta}\big[S(\eta)-\eta w\big].
-$$
+G(w)=\min_{\eta}\big[S(\eta)-\eta w\big]
+```
 The flow is **au** if $G(c)>0$. Otherwise it is **cuu** if the minimiser $\eta^\ast<0$ and **cdu** if
 $\eta^\ast>0$. The paper proves the following:
 
