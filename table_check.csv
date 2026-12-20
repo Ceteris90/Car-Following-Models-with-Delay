@@ -1,0 +1,196 @@
+table,row,column,draft4,recomputed,difference,note
+onset (tab:onset),B a=2.05,tau*,0.3155,0.3155,+0,
+onset (tab:onset),B a=2.05,xi*,4.715,4.7148,-0.0002,
+onset (tab:onset),B a=2.05,w_g,0.869,0.8689,-0.0001,
+onset (tab:onset),B a=2.05,dtau computed,0.0285,0.0285,+0,
+onset (tab:onset),B a=2.05,dtau predicted,0.0696,0.0697,+0.0001,
+onset (tab:onset),B a=2.3,tau*,0.3262,0.3262,+0,
+onset (tab:onset),B a=2.3,xi*,3.909,3.9087,-0.0003,
+onset (tab:onset),B a=2.3,w_g,0.744,0.7438,-0.0002,
+onset (tab:onset),B a=2.3,dtau computed,0.0115,0.0115,+0,
+onset (tab:onset),B a=2.3,dtau predicted,0.0145,0.0145,+0,
+onset (tab:onset),B a=2.5,tau*,0.322,0.322,+0,
+onset (tab:onset),B a=2.5,xi*,3.639,3.6389,-0.0001,
+onset (tab:onset),B a=2.5,w_g,0.702,0.7024,+0.0004,
+onset (tab:onset),B a=2.5,dtau computed,0.0075,0.0075,+0,
+onset (tab:onset),B a=2.5,dtau predicted,0.0084,0.0084,+0,
+onset (tab:onset),C a=1.2,tau*,0.5522,0.5522,+0,
+onset (tab:onset),C a=1.2,xi*,4.546,4.5459,-0.0001,
+onset (tab:onset),C a=1.2,w_g,0.618,0.618,+0,
+onset (tab:onset),C a=1.2,dtau computed,0.0062,0.0062,+0,
+onset (tab:onset),C a=1.2,dtau predicted,0.0064,0.0064,+0,
+onset (tab:onset),C a=1.5,tau*,0.5058,0.5058,+0,
+onset (tab:onset),C a=1.5,xi*,4.344,4.3435,-0.0005,
+onset (tab:onset),C a=1.5,w_g,0.569,0.5688,-0.0002,
+onset (tab:onset),C a=1.5,dtau computed,0.0019,0.0019,+0,
+onset (tab:onset),C a=1.5,dtau predicted,0.0019,0.0019,+0,
+onset (tab:onset),C a=2.0,tau*,0.4333,0.4333,+0,
+onset (tab:onset),C a=2.0,xi*,4.192,4.1919,-0.0001,
+onset (tab:onset),C a=2.0,w_g,0.542,0.542,+0,
+onset (tab:onset),C a=2.0,dtau computed,0.0006,0.0006,+0,
+onset (tab:onset),C a=2.0,dtau predicted,0.0006,0.0006,+0,
+class counts (tab:counts),tau=0,stable,1316,1316,+0,
+class counts (tab:counts),tau=0,cuu,230,230,+0,
+class counts (tab:counts),tau=0,au,434,434,+0,
+class counts (tab:counts),tau=0,cdu,260,260,+0,
+class counts (tab:counts),tau=0,local,0,0,+0,
+class counts (tab:counts),"A, tau=0.25",stable,984,984,+0,
+class counts (tab:counts),"A, tau=0.25",cuu,239,239,+0,
+class counts (tab:counts),"A, tau=0.25",au,694,694,+0,
+class counts (tab:counts),"A, tau=0.25",cdu,323,323,+0,
+class counts (tab:counts),"A, tau=0.25",local,0,0,+0,
+class counts (tab:counts),"A, tau=0.5",stable,803,803,+0,
+class counts (tab:counts),"A, tau=0.5",cuu,127,127,+0,
+class counts (tab:counts),"A, tau=0.5",au,873,873,+0,
+class counts (tab:counts),"A, tau=0.5",cdu,437,437,+0,
+class counts (tab:counts),"A, tau=0.5",local,0,0,+0,
+class counts (tab:counts),"B, tau=0.25",stable,1316,1316,+0,
+class counts (tab:counts),"B, tau=0.25",cuu,185,185,+0,
+class counts (tab:counts),"B, tau=0.25",au,464,464,+0,
+class counts (tab:counts),"B, tau=0.25",cdu,275,275,+0,
+class counts (tab:counts),"B, tau=0.25",local,0,0,+0,
+class counts (tab:counts),"B, tau=0.5",stable,955,955,+0,
+class counts (tab:counts),"B, tau=0.5",cuu,49,49,+0,
+class counts (tab:counts),"B, tau=0.5",au,846,846,+0,
+class counts (tab:counts),"B, tau=0.5",cdu,315,315,+0,
+class counts (tab:counts),"B, tau=0.5",local,75,75,+0,
+class counts (tab:counts),"C, tau=0.25",stable,1552,1552,+0,
+class counts (tab:counts),"C, tau=0.25",cuu,131,131,+0,
+class counts (tab:counts),"C, tau=0.25",au,329,329,+0,
+class counts (tab:counts),"C, tau=0.25",cdu,228,228,+0,
+class counts (tab:counts),"C, tau=0.25",local,0,0,+0,
+class counts (tab:counts),"C, tau=0.5",stable,1356,1356,+0,
+class counts (tab:counts),"C, tau=0.5",cuu,70,70,+0,
+class counts (tab:counts),"C, tau=0.5",au,573,573,+0,
+class counts (tab:counts),"C, tau=0.5",cdu,217,217,+0,
+class counts (tab:counts),"C, tau=0.5",local,24,24,+0,
+validation (tab:validation),A he=3.38 a=0.5 tau=0.57,G(c) theory,-0.7713,-0.7762,-0.0049,
+validation (tab:validation),A he=3.38 a=0.5 tau=0.57,G(c) simulation,-0.7717,-0.7762,-0.0045,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+validation (tab:validation),B he=1.78 a=1.09 tau=0.5,G(c) theory,0.2425,0.2452,+0.0027,
+validation (tab:validation),B he=1.78 a=1.09 tau=0.5,G(c) simulation,0.2386,0.2415,+0.0029,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+validation (tab:validation),A he=2.35 a=0.89 tau=0.47,G(c) theory,0.0898,0.0883,-0.0015,
+validation (tab:validation),A he=2.35 a=0.89 tau=0.47,G(c) simulation,0.0902,0.1037,+0.0135,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+validation (tab:validation),A he=2.81 a=1.34 tau=0.17,G(c) theory,-0.0094,-0.0089,+0.0005,
+validation (tab:validation),A he=2.81 a=1.34 tau=0.17,G(c) simulation,-0.0096,-0.0119,-0.0023,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+validation (tab:validation),C he=2.0 a=2.3 tau=0.5,G(c) theory,0.4174,0.4174,+0,
+validation (tab:validation),C he=2.0 a=2.3 tau=0.5,G(c) simulation,0.4147,0.4145,-0.0002,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+validation (tab:validation),C he=2.0 a=1.6 tau=0.1,G(c) theory,-0.1434,-0.1434,+0,
+validation (tab:validation),C he=2.0 a=1.6 tau=0.1,G(c) simulation,-0.1454,-0.1458,-0.0004,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+validation (tab:validation),A he=1.65 a=1.96 tau=0.31,G(c) theory,0.0019,0.0056,+0.0037,
+validation (tab:validation),A he=1.65 a=1.96 tau=0.31,G(c) simulation,-0.0011,0.0025,+0.0036,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+validation (tab:validation),A he=1.45 a=1.85 tau=0.3,G(c) theory,,-0.0689,,new row (case of Fig. 1)
+validation (tab:validation),A he=1.45 a=1.85 tau=0.3,G(c) simulation,,-0.071,,new row (case of Fig. 1)
+validation (tab:validation),A he=2.0 a=1.6 tau=0.3,G(c) theory,,0.1206,,new row (case of Fig. 1)
+validation (tab:validation),A he=2.0 a=1.6 tau=0.3,G(c) simulation,,0.1175,,new row (case of Fig. 1)
+validation (tab:validation),A he=2.42 a=0.3 tau=0.3,G(c) theory,,-0.1657,,new row (case of Fig. 1)
+validation (tab:validation),A he=2.42 a=0.3 tau=0.3,G(c) simulation,,-0.1689,,new row (case of Fig. 1)
+validation (tab:validation),B he=2.16 a=1.76 tau=0.3,G(c) theory,,-0.063,,new row (case of Fig. 1)
+validation (tab:validation),B he=2.16 a=1.76 tau=0.3,G(c) simulation,,-0.0657,,new row (case of Fig. 1)
+validation (tab:validation),B he=1.88 a=1.08 tau=0.3,G(c) theory,,0.1323,,new row (case of Fig. 1)
+validation (tab:validation),B he=1.88 a=1.08 tau=0.3,G(c) simulation,,0.1286,,new row (case of Fig. 1)
+validation (tab:validation),B he=2.26 a=0.24 tau=0.3,G(c) theory,,-0.1265,,new row (case of Fig. 1)
+validation (tab:validation),B he=2.26 a=0.24 tau=0.3,G(c) simulation,,-0.1302,,new row (case of Fig. 1)
+validation (tab:validation),C he=1.89 a=1.07 tau=0.3,G(c) theory,,-0.0707,,new row (case of Fig. 1)
+validation (tab:validation),C he=1.89 a=1.07 tau=0.3,G(c) simulation,,-0.0724,,new row (case of Fig. 1)
+validation (tab:validation),C he=1.88 a=0.51 tau=0.3,G(c) theory,,0.1198,,new row (case of Fig. 1)
+validation (tab:validation),C he=1.88 a=0.51 tau=0.3,G(c) simulation,,0.116,,new row (case of Fig. 1)
+validation (tab:validation),C he=2.3 a=0.18 tau=0.3,G(c) theory,,-0.1378,,new row (case of Fig. 1)
+validation (tab:validation),C he=2.3 a=0.18 tau=0.3,G(c) simulation,,-0.1405,,new row (case of Fig. 1)
+IDM (tab:idm),uniform rho=45 tau=0.0,sigma,0.001,0.001,+0,
+IDM (tab:idm),uniform rho=45 tau=0.0,G(c),-0.0091,-0.0091,+0,
+IDM (tab:idm),uniform rho=45 tau=0.0,simulation,-0.0103,-0.0082,+0.0021,fit window now 250-500 s
+IDM (tab:idm),uniform rho=60 tau=0.6,sigma,0.0026,0.0026,+0,
+IDM (tab:idm),uniform rho=60 tau=0.6,G(c),-0.1121,-0.1121,+0,
+IDM (tab:idm),uniform rho=60 tau=0.6,simulation,-0.1128,-0.1134,-0.0006,fit window now 250-500 s
+IDM (tab:idm),uniform rho=45 tau=1.0,sigma,0.1096,0.1096,+0,
+IDM (tab:idm),uniform rho=45 tau=1.0,G(c),0.0962,0.0962,+0,
+IDM (tab:idm),uniform rho=45 tau=1.0,simulation,0.0949,0.0944,-0.0005,fit window now 250-500 s
+IDM (tab:idm),uniform rho=20 tau=1.4,sigma,0.0444,0.0444,+0,
+IDM (tab:idm),uniform rho=20 tau=1.4,G(c),-0.163,-0.163,+0,
+IDM (tab:idm),uniform rho=20 tau=1.4,simulation,-0.1629,-0.1642,-0.0013,fit window now 250-500 s
+IDM (tab:idm),A rho=70 tau=0.4,sigma,0.0116,0.0116,+0,
+IDM (tab:idm),A rho=70 tau=0.4,G(c),-0.0251,-0.0251,+0,
+IDM (tab:idm),A rho=70 tau=0.4,simulation,-0.0265,-0.0264,+0.0001,fit window now 250-500 s
+beta (tab:beta),he=1.0,v_e,0.2,0.2,+0,
+beta (tab:beta),he=1.0,beta,0.42,0.42,+0,
+beta (tab:beta),he=2.0,v_e,0.96,0.96,+0,
+beta (tab:beta),he=2.0,beta,1.0,1.0,+0,
+beta (tab:beta),he=3.0,v_e,1.73,1.73,+0,
+beta (tab:beta),he=3.0,beta,0.42,0.42,+0,
+beta (tab:beta),he=4.0,v_e,1.93,1.93,+0,
+beta (tab:beta),he=4.0,beta,0.07,0.07,+0,
+pinch (tab:pinch),B a=2.3 tau-tau*=0.002,eps,0.0083,0.0083,+0,
+pinch (tab:pinch),B a=2.3 tau-tau*=0.002,w_g,0.734,0.7337,-0.0003,
+pinch (tab:pinch),B a=2.3 tau-tau*=0.002,saddle,-0.0572,-0.0572,+0,
+pinch (tab:pinch),B a=2.3 tau-tau*=0.002,min-max,-0.0572,-0.0572,+0,
+pinch (tab:pinch),B a=2.3 tau-tau*=0.002,simulation,-0.0481,-0.0582,-0.0101,"draft 4 used dt=0.005, which rounded tau*+0.002 and tau*+0.006 to the same delay; now dt divides tau exactly"
+pinch (tab:pinch),B a=2.3 tau-tau*=0.006,eps,0.0251,0.0251,+0,
+pinch (tab:pinch),B a=2.3 tau-tau*=0.006,w_g,0.715,0.7149,-0.0001,
+pinch (tab:pinch),B a=2.3 tau-tau*=0.006,saddle,-0.0328,-0.0328,+0,
+pinch (tab:pinch),B a=2.3 tau-tau*=0.006,min-max,-0.0328,-0.0328,+0,
+pinch (tab:pinch),B a=2.3 tau-tau*=0.006,simulation,-0.0481,-0.0339,+0.0142,"draft 4 used dt=0.005, which rounded tau*+0.002 and tau*+0.006 to the same delay; now dt divides tau exactly"
+pinch (tab:pinch),B a=2.3 tau-tau*=0.012,eps,0.0505,0.0505,+0,
+pinch (tab:pinch),B a=2.3 tau-tau*=0.012,w_g,0.689,0.6894,+0.0004,
+pinch (tab:pinch),B a=2.3 tau-tau*=0.012,saddle,0.0027,0.0027,+0,
+pinch (tab:pinch),B a=2.3 tau-tau*=0.012,min-max,0.0027,0.0027,+0,
+pinch (tab:pinch),B a=2.3 tau-tau*=0.012,simulation,0.0112,0.0007,-0.0105,"draft 4 used dt=0.005, which rounded tau*+0.002 and tau*+0.006 to the same delay; now dt divides tau exactly"
+pinch (tab:pinch),B a=2.3 tau-tau*=0.02,eps,0.0844,0.0844,+0,
+pinch (tab:pinch),B a=2.3 tau-tau*=0.02,w_g,0.659,0.6595,+0.0005,
+pinch (tab:pinch),B a=2.3 tau-tau*=0.02,saddle,0.0477,0.0477,+0,
+pinch (tab:pinch),B a=2.3 tau-tau*=0.02,min-max,0.0477,0.0477,+0,
+pinch (tab:pinch),B a=2.3 tau-tau*=0.02,simulation,0.0392,0.0463,+0.0071,"draft 4 used dt=0.005, which rounded tau*+0.002 and tau*+0.006 to the same delay; now dt divides tau exactly"
+pinch (tab:pinch),C a=1.5 tau-tau*=0.002,eps,0.0058,0.0058,+0,
+pinch (tab:pinch),C a=1.5 tau-tau*=0.002,w_g,0.566,0.5662,+0.0002,
+pinch (tab:pinch),C a=1.5 tau-tau*=0.002,saddle,0.0003,0.0003,+0,
+pinch (tab:pinch),C a=1.5 tau-tau*=0.002,min-max,0.0003,0.0003,+0,
+pinch (tab:pinch),C a=1.5 tau-tau*=0.002,simulation,0.0054,-0.001,-0.0064,"draft 4 used dt=0.005, which rounded tau*+0.002 and tau*+0.006 to the same delay; now dt divides tau exactly"
+pinch (tab:pinch),C a=1.5 tau-tau*=0.006,eps,0.0173,0.0173,+0,
+pinch (tab:pinch),C a=1.5 tau-tau*=0.006,w_g,0.561,0.5613,+0.0003,
+pinch (tab:pinch),C a=1.5 tau-tau*=0.006,saddle,0.0124,0.0124,+0,
+pinch (tab:pinch),C a=1.5 tau-tau*=0.006,min-max,0.0124,0.0124,+0,
+pinch (tab:pinch),C a=1.5 tau-tau*=0.006,simulation,0.0054,0.0111,+0.0057,"draft 4 used dt=0.005, which rounded tau*+0.002 and tau*+0.006 to the same delay; now dt divides tau exactly"
+pinch (tab:pinch),C a=1.5 tau-tau*=0.012,eps,0.0343,0.0343,+0,
+pinch (tab:pinch),C a=1.5 tau-tau*=0.012,w_g,0.554,0.5543,+0.0003,
+pinch (tab:pinch),C a=1.5 tau-tau*=0.012,saddle,0.0301,0.0301,+0,
+pinch (tab:pinch),C a=1.5 tau-tau*=0.012,min-max,0.0301,0.0301,+0,
+pinch (tab:pinch),C a=1.5 tau-tau*=0.012,simulation,0.0349,0.0287,-0.0062,"draft 4 used dt=0.005, which rounded tau*+0.002 and tau*+0.006 to the same delay; now dt divides tau exactly"
+pinch (tab:pinch),C a=1.5 tau-tau*=0.02,eps,0.0563,0.0563,+0,
+pinch (tab:pinch),C a=1.5 tau-tau*=0.02,w_g,0.546,0.5456,-0.0004,
+pinch (tab:pinch),C a=1.5 tau-tau*=0.02,saddle,0.0531,0.0531,+0,
+pinch (tab:pinch),C a=1.5 tau-tau*=0.02,min-max,0.0531,0.0531,+0,
+pinch (tab:pinch),C a=1.5 tau-tau*=0.02,simulation,0.0492,0.0516,+0.0024,"draft 4 used dt=0.005, which rounded tau*+0.002 and tau*+0.006 to the same delay; now dt divides tau exactly"
+convergence (tab:conv),A he=2.0 a=1.6 tau=0.3,G(c) N8,0.1206372,0.1206372,+0,
+convergence (tab:conv),A he=2.0 a=1.6 tau=0.3,G(c) N30,0.1206372,0.1206372,+0,
+convergence (tab:conv),A he=2.0 a=1.6 tau=0.3,G(c) nxi12,0.1206372,0.1206372,+0,
+convergence (tab:conv),A he=2.0 a=1.6 tau=0.3,G(c) nxi192,0.1206372,0.1206372,+0,
+convergence (tab:conv),A he=2.0 a=1.6 tau=0.3,simulation dt=0.02,0.11655,0.1177,+0.00115,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+convergence (tab:conv),A he=2.0 a=1.6 tau=0.3,simulation dt=0.01,,0.11773,,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+convergence (tab:conv),A he=2.0 a=1.6 tau=0.3,simulation dt=0.005,0.11657,0.11774,+0.00117,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+convergence (tab:conv),A he=2.0 a=1.6 tau=0.3,simulation dt=0.0025,0.11657,0.11774,+0.00117,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+convergence (tab:conv),B he=2.0 a=2.3 tau=0.4,G(c) N8,0.2898574,0.2898574,+0,
+convergence (tab:conv),B he=2.0 a=2.3 tau=0.4,G(c) N30,0.2898574,0.2898574,+0,
+convergence (tab:conv),B he=2.0 a=2.3 tau=0.4,G(c) nxi12,0.2898574,0.2898574,+0,
+convergence (tab:conv),B he=2.0 a=2.3 tau=0.4,G(c) nxi192,0.2898574,0.2898574,+0,
+convergence (tab:conv),B he=2.0 a=2.3 tau=0.4,simulation dt=0.02,0.28554,0.2855,-4e-05,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+convergence (tab:conv),B he=2.0 a=2.3 tau=0.4,simulation dt=0.01,,0.28522,,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+convergence (tab:conv),B he=2.0 a=2.3 tau=0.4,simulation dt=0.005,0.28535,0.28495,-0.0004,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+convergence (tab:conv),B he=2.0 a=2.3 tau=0.4,simulation dt=0.0025,0.28534,0.28484,-0.0005,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+convergence (tab:conv),C he=2.0 a=2.3 tau=0.5,G(c) N8,0.4173795,0.4173795,+0,
+convergence (tab:conv),C he=2.0 a=2.3 tau=0.5,G(c) N30,0.4173795,0.4173795,+0,
+convergence (tab:conv),C he=2.0 a=2.3 tau=0.5,G(c) nxi12,0.4173795,0.4173795,+0,
+convergence (tab:conv),C he=2.0 a=2.3 tau=0.5,G(c) nxi192,0.4173795,0.4173795,+0,
+convergence (tab:conv),C he=2.0 a=2.3 tau=0.5,simulation dt=0.02,0.4133,0.41286,-0.00044,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+convergence (tab:conv),C he=2.0 a=2.3 tau=0.5,simulation dt=0.01,,0.41206,,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+convergence (tab:conv),C he=2.0 a=2.3 tau=0.5,simulation dt=0.005,0.41265,0.41202,-0.00063,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+convergence (tab:conv),C he=2.0 a=2.3 tau=0.5,simulation dt=0.0025,0.41262,0.41199,-0.00063,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+convergence (tab:conv),B he=1.78 a=1.09 tau=0.5,G(c) N8,0.2451699,0.2451699,+0,
+convergence (tab:conv),B he=1.78 a=1.09 tau=0.5,G(c) N30,0.2451699,0.2451699,+0,
+convergence (tab:conv),B he=1.78 a=1.09 tau=0.5,G(c) nxi12,0.2451699,0.2451699,+0,
+convergence (tab:conv),B he=1.78 a=1.09 tau=0.5,G(c) nxi192,0.2451699,0.2451699,+0,
+convergence (tab:conv),B he=1.78 a=1.09 tau=0.5,simulation dt=0.02,,0.23774,,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+convergence (tab:conv),B he=1.78 a=1.09 tau=0.5,simulation dt=0.01,,0.23764,,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+convergence (tab:conv),B he=1.78 a=1.09 tau=0.5,simulation dt=0.005,,0.23758,,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+convergence (tab:conv),B he=1.78 a=1.09 tau=0.5,simulation dt=0.0025,,0.23754,,draft 4: forward Euler on the nonlinear model; now Heun on eq. (2)
+remark (P1) check,"all models, h_e=2",string-unstable points,698,707,+9,"grid tau 0.05-0.9, a 0.2-2.5, 18x18 per model"
+remark (P1) check,"all models, h_e=2",min gap to competing maximum,0.087,0.064,-0.023,
+remark (P1) check,"all models, h_e=2",min root separation,0.019,0.0157,-0.0033,
